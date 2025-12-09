@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Vijay Electronics",
+  "description": "International Electronics Sale & Service | CCTV Camera Experts. Complete website with Admin Dashboard and AI Voice Agent.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
